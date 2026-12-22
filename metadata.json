@@ -1,0 +1,6 @@
+{
+  "name": "Nihai Karar",
+  "description": "Canlı spor istatistik analizi, oyun gücü hesaplama ve kupon takip uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
